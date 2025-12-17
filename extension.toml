@@ -1,0 +1,7 @@
+id = "solstice"
+name = "Solstice"
+version = "0.1.0"
+schema_version = 1
+authors = ["kw <kw@kev1nweng.space>"]
+description = "A painterly theme suite featuring Estival (Light) inspired by Van Gogh and Hibernal (Dark) inspired by Monet. Soft, warm, and distraction-free."
+repository = "https://github.com/kev1nweng/solstice-zed"
